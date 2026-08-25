@@ -1,0 +1,28 @@
+{
+  "name": "line-cafe-rich-menu",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Rich Menu assets and deployment tools for Zona Cafe Bot",
+  "scripts": {
+    "build": "tsc",
+    "image": "tsx src/renderImage.ts",
+    "test": "tsx --test src/**/*.test.ts",
+    "richmenu": "tsx src/cli.ts",
+    "deploy": "npm run image && tsx src/cli.ts deploy",
+    "status": "tsx src/cli.ts status",
+    "list": "tsx src/cli.ts list"
+  },
+  "dependencies": {
+    "@resvg/resvg-js": "^2.6.2",
+    "dotenv": "^16.6.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.30",
+    "tsx": "^4.20.3",
+    "typescript": "^5.8.3"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
