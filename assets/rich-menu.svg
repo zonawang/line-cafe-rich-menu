@@ -1,66 +1,152 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="2500" height="1686" viewBox="0 0 2500 1686">
   <defs>
-    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#FFF9EF"/>
-      <stop offset="1" stop-color="#F2E4CF"/>
+    <linearGradient id="canvas" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F4E9D7"/>
+      <stop offset="1" stop-color="#D9C19F"/>
     </linearGradient>
-    <linearGradient id="coffee" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#5A3E2B"/>
-      <stop offset="1" stop-color="#7B5338"/>
+    <linearGradient id="hero" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#273F35"/>
+      <stop offset="0.55" stop-color="#355647"/>
+      <stop offset="1" stop-color="#172D26"/>
     </linearGradient>
-    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
-      <feDropShadow dx="0" dy="16" stdDeviation="18" flood-color="#3C271A" flood-opacity="0.16"/>
+    <linearGradient id="cream" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFFDF7"/>
+      <stop offset="1" stop-color="#EFE2CD"/>
+    </linearGradient>
+    <linearGradient id="terracotta" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#C96D46"/>
+      <stop offset="1" stop-color="#923C2E"/>
+    </linearGradient>
+    <linearGradient id="mocha" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#654635"/>
+      <stop offset="1" stop-color="#3F2B24"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.15" cy="0.1" r="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity=".38"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="30" height="30" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="2.2" fill="#F6D99E" fill-opacity=".16"/>
+    </pattern>
+    <filter id="shadow" x="-15%" y="-15%" width="130%" height="140%">
+      <feDropShadow dx="0" dy="22" stdDeviation="24" flood-color="#2B1D16" flood-opacity=".2"/>
     </filter>
     <style>
-      .title { font-family: -apple-system, BlinkMacSystemFont, "Noto Sans TC", sans-serif; font-size: 72px; font-weight: 700; letter-spacing: 3px; }
-      .sub { font-family: -apple-system, BlinkMacSystemFont, "Noto Sans TC", sans-serif; font-size: 34px; font-weight: 500; letter-spacing: 2px; }
-      .line { fill: none; stroke: currentColor; stroke-width: 28; stroke-linecap: round; stroke-linejoin: round; }
+      .sans { font-family: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif; }
+      .serif { font-family: "Noto Serif TC", "Songti TC", serif; }
+      .title { font-size: 82px; font-weight: 800; letter-spacing: 6px; }
+      .sub { font-size: 32px; font-weight: 500; letter-spacing: 3px; }
+      .eyebrow { font-size: 23px; font-weight: 700; letter-spacing: 7px; }
+      .num { font-size: 38px; font-weight: 800; letter-spacing: 2px; }
+      .icon { fill: none; stroke: currentColor; stroke-width: 20; stroke-linecap: round; stroke-linejoin: round; }
     </style>
   </defs>
 
-  <rect width="2500" height="1686" fill="#EAD9BF"/>
+  <rect width="2500" height="1686" fill="url(#canvas)"/>
+  <path d="M0 1510C470 1370 760 1600 1210 1500s820-410 1290-250v436H0Z" fill="#B68C5A" opacity=".13"/>
 
-  <g transform="translate(30 30)" filter="url(#shadow)">
-    <rect width="1190" height="783" rx="44" fill="url(#coffee)"/>
-    <g transform="translate(100 210) scale(.65)" color="#FFF9EF">
-      <path class="line" d="M45 95h280v175c0 105-65 165-140 165S45 375 45 270V95Z"/>
-      <path class="line" d="M325 145h50c75 0 90 145 0 155h-48"/>
-      <path class="line" d="M105 28c-30-35 35-50 0-88M205 28c-30-35 35-50 0-88"/>
+  <!-- 01 / nearby coffee -->
+  <g transform="translate(28 28)" filter="url(#shadow)">
+    <rect width="1194" height="787" rx="66" fill="url(#hero)"/>
+    <rect width="1194" height="787" rx="66" fill="url(#dots)"/>
+    <circle cx="1080" cy="-5" r="320" fill="#D7A656" opacity=".1"/>
+    <path d="M1080 0c-78 104-109 195-92 274M1095 48c-44 14-89 5-127-30M1058 112c47 7 83-6 118-39M1028 182c-48 5-83-8-116-37M1001 250c48-2 81-19 111-55" fill="none" stroke="#E4BE78" stroke-width="11" stroke-linecap="round" opacity=".55"/>
+    <g transform="translate(70 62)">
+      <rect width="145" height="58" rx="29" fill="#F3D797"/>
+      <text x="72" y="40" text-anchor="middle" class="sans num" fill="#20382E">01</text>
     </g>
-    <text x="755" y="355" text-anchor="middle" class="title" fill="#FFF9EF">找附近咖啡</text>
-    <text x="755" y="428" text-anchor="middle" class="sub" fill="#EFD9B8">傳送位置開始推薦</text>
+    <text x="1120" y="104" text-anchor="end" class="sans eyebrow" fill="#E7C984">DISCOVER</text>
+    <g transform="translate(104 230)" color="#F6EBD7">
+      <path class="icon" d="M32 91h304v170c0 115-61 178-152 178S32 376 32 261V91Z"/>
+      <path class="icon" d="M336 145h48c105 0 105 166 0 166h-47"/>
+      <path class="icon" d="M103 29c-31-43 36-58 0-105M205 29c-31-43 36-58 0-105"/>
+      <circle cx="184" cy="261" r="67" fill="#D69B56" stroke="none" opacity=".22"/>
+      <path d="M184 219c-45 0-65 34-65 61 0 45 65 91 65 91s65-46 65-91c0-27-20-61-65-61Zm0 84a25 25 0 1 1 0-50 25 25 0 0 1 0 50Z" fill="#F6EBD7" stroke="none"/>
+    </g>
+    <text x="650" y="398" class="sans title" fill="#FFF9EC">找附近咖啡</text>
+    <text x="654" y="472" class="sans sub" fill="#E8CFA6">分享位置，探索命定咖啡館</text>
+    <path d="M655 533h340" stroke="#D69B56" stroke-width="5" stroke-linecap="round"/>
+    <g transform="translate(650 580)">
+      <rect width="355" height="82" rx="41" fill="#F6EBD7"/>
+      <text x="154" y="55" text-anchor="middle" class="sans" font-size="30" font-weight="700" fill="#20382E">開始探索</text>
+      <path d="M285 41h30m-12-12 12 12-12 12" fill="none" stroke="#20382E" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
   </g>
 
-  <g transform="translate(1280 30)" filter="url(#shadow)">
-    <rect width="1190" height="783" rx="44" fill="url(#paper)"/>
-    <g transform="translate(100 210) scale(.65)" color="#6B4934">
-      <path class="line" d="M65 25h270a55 55 0 0 1 55 55v315a55 55 0 0 1-55 55H65a55 55 0 0 1-55-55V80a55 55 0 0 1 55-55Z"/>
-      <path class="line" d="M95 135h205M95 235h205M95 335h130"/>
-      <circle cx="340" cy="335" r="25" fill="#C7834B" stroke="none"/>
+  <!-- 02 / current preferences -->
+  <g transform="translate(1278 28)" filter="url(#shadow)">
+    <rect width="1194" height="787" rx="66" fill="url(#cream)"/>
+    <rect width="1194" height="787" rx="66" fill="url(#glow)"/>
+    <path d="M0 605c260-76 422 83 642 1s349-216 552-128v309H0Z" fill="#D7B88B" opacity=".18"/>
+    <g transform="translate(70 62)">
+      <rect width="145" height="58" rx="29" fill="#355647"/>
+      <text x="72" y="40" text-anchor="middle" class="sans num" fill="#FFF9EC">02</text>
     </g>
-    <text x="755" y="355" text-anchor="middle" class="title" fill="#5A3E2B">我的偏好</text>
-    <text x="755" y="428" text-anchor="middle" class="sub" fill="#8A6A50">查看目前設定</text>
+    <text x="1120" y="104" text-anchor="end" class="sans eyebrow" fill="#9A6B42">PROFILE</text>
+    <g transform="translate(92 228)" color="#355647">
+      <rect class="icon" x="8" y="8" width="366" height="418" rx="56"/>
+      <path class="icon" d="M82 115h218M82 196h218M82 277h122"/>
+      <path d="M274 323c18-28 66-24 70 15 4 42-70 86-70 86s-74-44-70-86c4-39 52-43 70-15Z" fill="#C86642" stroke="none"/>
+    </g>
+    <text x="617" y="392" class="sans title" fill="#2E443A">我的偏好</text>
+    <text x="621" y="466" class="sans sub" fill="#84654D">看看目前最懂你的條件</text>
+    <g transform="translate(617 539)" class="sans" font-size="27" font-weight="650" fill="#714C35">
+      <rect width="128" height="58" rx="29" fill="#E5D2B6"/><text x="64" y="39" text-anchor="middle">安靜</text>
+      <rect x="144" width="128" height="58" rx="29" fill="#E5D2B6"/><text x="208" y="39" text-anchor="middle">插座</text>
+      <rect x="288" width="174" height="58" rx="29" fill="#E5D2B6"/><text x="375" y="39" text-anchor="middle">適合工作</text>
+    </g>
+    <path d="M621 661h420m-24-18 18 18-18 18" fill="none" stroke="#355647" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
   </g>
 
-  <g transform="translate(30 873)" filter="url(#shadow)">
-    <rect width="1190" height="783" rx="44" fill="url(#paper)"/>
-    <g transform="translate(100 210) scale(.65)" color="#6B4934">
-      <path class="line" d="M55 395V125M180 395V45M305 395V205"/>
-      <circle cx="55" cy="230" r="45" fill="#C7834B" stroke="#6B4934" stroke-width="24"/>
-      <circle cx="180" cy="165" r="45" fill="#C7834B" stroke="#6B4934" stroke-width="24"/>
-      <circle cx="305" cy="315" r="45" fill="#C7834B" stroke="#6B4934" stroke-width="24"/>
+  <!-- 03 / set preferences -->
+  <g transform="translate(28 871)" filter="url(#shadow)">
+    <rect width="1194" height="787" rx="66" fill="url(#terracotta)"/>
+    <circle cx="50" cy="810" r="360" fill="#F6CC8B" opacity=".1"/>
+    <path d="M-65 677c168-30 281-145 332-302 86 137 59 276-32 411" fill="none" stroke="#F6D29A" stroke-width="14" opacity=".27"/>
+    <g transform="translate(70 62)">
+      <rect width="145" height="58" rx="29" fill="#F8E8CF"/>
+      <text x="72" y="40" text-anchor="middle" class="sans num" fill="#8C362B">03</text>
     </g>
-    <text x="755" y="355" text-anchor="middle" class="title" fill="#5A3E2B">設定偏好</text>
-    <text x="755" y="428" text-anchor="middle" class="sub" fill="#8A6A50">安靜・插座・適合工作</text>
+    <text x="1120" y="104" text-anchor="end" class="sans eyebrow" fill="#F2CE9F">CUSTOMIZE</text>
+    <g transform="translate(102 230)" color="#FFF5E8">
+      <path class="icon" d="M60 20v410M190 20v410M320 20v410"/>
+      <circle cx="60" cy="155" r="55" fill="#A64031" stroke="#FFF5E8" stroke-width="20"/>
+      <circle cx="190" cy="305" r="55" fill="#A64031" stroke="#FFF5E8" stroke-width="20"/>
+      <circle cx="320" cy="115" r="55" fill="#A64031" stroke="#FFF5E8" stroke-width="20"/>
+    </g>
+    <text x="625" y="397" class="sans title" fill="#FFF8EC">設定偏好</text>
+    <text x="629" y="471" class="sans sub" fill="#F6D7B2">調整成最適合你的咖啡地圖</text>
+    <g transform="translate(625 548)">
+      <rect width="426" height="92" rx="46" fill="#FFF3E1"/>
+      <text x="184" y="61" text-anchor="middle" class="sans" font-size="31" font-weight="750" fill="#943D30">開始設定</text>
+      <circle cx="359" cy="46" r="26" fill="#C15D40"/>
+      <path d="M348 46h22m-11-11v22" stroke="#FFF3E1" stroke-width="6" stroke-linecap="round"/>
+    </g>
   </g>
 
-  <g transform="translate(1280 873)" filter="url(#shadow)">
-    <rect width="1190" height="783" rx="44" fill="url(#coffee)"/>
-    <g transform="translate(100 210) scale(.65)" color="#FFF9EF">
-      <circle class="line" cx="200" cy="205" r="185"/>
-      <path class="line" d="M125 140c15-75 145-85 165-8 20 74-85 82-85 160M205 376h1"/>
+  <!-- 04 / guide -->
+  <g transform="translate(1278 871)" filter="url(#shadow)">
+    <rect width="1194" height="787" rx="66" fill="url(#mocha)"/>
+    <rect width="1194" height="787" rx="66" fill="url(#dots)" opacity=".55"/>
+    <circle cx="1135" cy="650" r="310" fill="#C87949" opacity=".12"/>
+    <g transform="translate(70 62)">
+      <rect width="145" height="58" rx="29" fill="#DDA163"/>
+      <text x="72" y="40" text-anchor="middle" class="sans num" fill="#3E2A23">04</text>
     </g>
-    <text x="755" y="355" text-anchor="middle" class="title" fill="#FFF9EF">使用說明</text>
-    <text x="755" y="428" text-anchor="middle" class="sub" fill="#EFD9B8">查看完整操作流程</text>
+    <text x="1120" y="104" text-anchor="end" class="sans eyebrow" fill="#E1B67F">GUIDE</text>
+    <g transform="translate(100 228)" color="#FFF5E7">
+      <circle class="icon" cx="205" cy="210" r="196"/>
+      <path class="icon" d="M130 151c8-65 66-94 122-74 53 19 75 89 34 130-31 31-81 37-81 103"/>
+      <path class="icon" d="M205 379h1"/>
+      <path d="M60 210a145 145 0 0 0 21 75" fill="none" stroke="#DDA163" stroke-width="14" stroke-linecap="round"/>
+    </g>
+    <text x="625" y="397" class="sans title" fill="#FFF8EC">使用說明</text>
+    <text x="629" y="471" class="sans sub" fill="#DFC19F">第一次使用？快速看懂流程</text>
+    <g transform="translate(625 548)" class="sans" font-size="27" fill="#F7E6D2">
+      <circle cx="24" cy="24" r="24" fill="#DDA163"/><text x="24" y="34" text-anchor="middle" font-weight="800" fill="#3E2A23">1</text><text x="62" y="34">分享位置</text>
+      <circle cx="230" cy="24" r="24" fill="#DDA163"/><text x="230" y="34" text-anchor="middle" font-weight="800" fill="#3E2A23">2</text><text x="268" y="34">取得推薦</text>
+      <circle cx="24" cy="98" r="24" fill="#DDA163"/><text x="24" y="108" text-anchor="middle" font-weight="800" fill="#3E2A23">3</text><text x="62" y="108">選擇時段</text>
+    </g>
   </g>
+
 </svg>

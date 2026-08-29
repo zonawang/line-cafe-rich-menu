@@ -4,7 +4,7 @@
     "height": 1686
   },
   "selected": true,
-  "name": "Zona Cafe Menu v1",
+  "name": "Zona Cafe Menu v2",
   "chatBarText": "☕ 咖啡選單",
   "areas": [
     {
@@ -41,4 +41,3 @@
     }
   ]
 }
-
